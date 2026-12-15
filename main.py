@@ -1,3 +1,9 @@
+"""One-line late excuse entry.
+
+Writes the single line to entry.txt inside the output directory
+the harness provides, falling back to /output.
+"""
+
 import os
 
 LINE = (
